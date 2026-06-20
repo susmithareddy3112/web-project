@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Chinta Susmitha reddy | Portfolio & Case Studies</title>
+  <meta name="description" content="Explore Chinta Susmitha reddy's portfolio of web applications, design systems, and open source projects. Filter by category and view live demos." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://chintasusmithareddy.dev/projects.html" />
+  <meta property="og:title"       content="Projects — Chinta Susmitha reddy" />
+  <meta property="og:description" content="A curated collection of web apps, design systems, and open source contributions." />
+  <meta property="og:url"         content="https://chintasusmithareddy.dev/projects.html" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>" />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <style>
+    .project-card { transition: opacity 0.3s ease, transform 0.3s ease; }
+  </style>
+</head>
+<body class="site-wrapper">
+
+  <a class="skip-nav" href="#main-content">Skip to main content</a>
+
+  <nav class="main-nav" id="main-nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="Chinta Susmitha reddy — Home">AM</a>
+      <ul class="nav-links" role="list" aria-label="Site pages">
+        <li><a href="index.html"    class="nav-link">Home</a></li>
+        <li><a href="about.html"    class="nav-link">About</a></li>
+        <li><a href="skills.html"   class="nav-link">Skills</a></li>
+        <li><a href="projects.html" class="nav-link" aria-current="page">Projects</a></li>
+        <li><a href="resume.html"   class="nav-link">Resume</a></li>
+        <li><a href="contact.html"  class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Switch to light mode" aria-pressed="false">
+          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+          <svg class="theme-icon-sun"  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="display:none"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </button>
+        <a href="contact.html" class="btn btn-primary btn-sm">Hire Me</a>
+        <button class="nav-burger" id="nav-burger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="burger-line" aria-hidden="true"></span>
+          <span class="burger-line" aria-hidden="true"></span>
+          <span class="burger-line" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <div class="nav-overlay" id="nav-overlay" aria-hidden="true"></div>
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Navigation menu" aria-modal="true">
+    <a href="index.html"    class="nav-link">🏠 Home</a>
+    <a href="about.html"    class="nav-link">👤 About</a>
+    <a href="skills.html"   class="nav-link">⚡ Skills</a>
+    <a href="projects.html" class="nav-link" aria-current="page">🚀 Projects</a>
+    <a href="resume.html"   class="nav-link">📄 Resume</a>
+    <a href="contact.html"  class="nav-link">✉️ Contact</a>
+    <div style="margin-top:auto;padding-top:1rem;border-top:1px solid var(--border-color);">
+      <a href="contact.html" class="btn btn-primary" style="width:100%;justify-content:center;">Hire Me</a>
+    </div>
+  </div>
+
+  <main class="main-content" id="main-content">
+
+    <!-- Page Hero -->
+    <section class="page-hero" aria-label="Projects page header">
+      <div class="orb orb-2" style="top:20%;left:5%;opacity:0.5;" aria-hidden="true"></div>
+      <div class="orb orb-1" style="bottom:10%;right:8%;opacity:0.4;" aria-hidden="true"></div>
+      <div class="container" style="position:relative;z-index:1;">
+        <span class="section-tag reveal">Portfolio</span>
+        <h1 class="page-hero__title reveal reveal-delay-1">My <span class="text-gradient">Projects</span></h1>
+        <p class="page-hero__desc reveal reveal-delay-2">A curated collection of work I'm proud of — from full-stack apps to open source libraries and design systems.</p>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" aria-labelledby="projects-heading">
+      <div class="container">
+        <h2 class="sr-only" id="projects-heading">All Projects</h2>
+
+        <!-- Filter Bar -->
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all" aria-pressed="true" id="filter-all">All Projects</button>
+          <button class="filter-btn" data-filter="web"     aria-pressed="false" id="filter-web">Web Apps</button>
+          <button class="filter-btn" data-filter="design"  aria-pressed="false" id="filter-design">Design</button>
+          <button class="filter-btn" data-filter="api"     aria-pressed="false" id="filter-api">APIs</button>
+          <button class="filter-btn" data-filter="oss"     aria-pressed="false" id="filter-oss">Open Source</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid" role="list" aria-label="Projects list" aria-live="polite" aria-atomic="false">
+
+          <!-- Project 1 — StellarUI -->
+          <article class="project-card reveal" role="listitem" data-category="design"
+            data-modal-data='{"title":"StellarUI Design System","desc":"A comprehensive component library built with React and TypeScript featuring 60+ accessible, customisable components. Includes full Storybook documentation, dark/light mode support, and an automated visual regression test suite with Chromatic.","tags":["React","TypeScript","Storybook","Chromatic","ARIA"],"live":"https://stellar-ui.dev","github":"https://github.com/chintasusmithareddy/stellar-ui"}'>
+            <div class="project-card__image img-zoom">
+              <img src="assets/images/project1.jpg" alt="StellarUI Design System — grid of accessible UI components on dark background" width="400" height="225" loading="lazy" />
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="skill-badge">React</span>
+                <span class="skill-badge badge-cyan">TypeScript</span>
+                <span class="skill-badge badge-amber">Storybook</span>
+              </div>
+              <h3 class="project-card__title">StellarUI Design System</h3>
+              <p class="project-card__desc">60+ accessible React components with full Storybook docs, dark mode support, and automated visual regression testing.</p>
+              <div class="project-card__actions">
+                <button class="btn btn-primary btn-sm" data-modal-trigger aria-label="View StellarUI Design System details">View Details</button>
+                <a href="https://github.com/chintasusmithareddy" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer" aria-label="StellarUI GitHub repository (opens in new tab)">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                  Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 — NovaPulse -->
+          <article class="project-card reveal reveal-delay-1" role="listitem" data-category="web"
+            data-modal-data='{"title":"NovaPulse Analytics","desc":"A real-time business analytics dashboard built with Next.js, D3.js, and PostgreSQL. Features live data streaming via WebSockets, customisable widget layouts, and PDF export. Serves 10k+ daily active users with sub-100ms query performance.","tags":["Next.js","D3.js","PostgreSQL","WebSockets","Redis"],"live":"https://novapulse.io","github":"https://github.com/chintasusmithareddy/novapulse"}'>
+            <div class="project-card__image img-zoom">
+              <img src="assets/images/project2.jpg" alt="NovaPulse Analytics — real-time charts and metrics dashboard" width="400" height="225" loading="lazy" />
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="skill-badge">Next.js</span>
+                <span class="skill-badge badge-cyan">D3.js</span>
+                <span class="skill-badge badge-green">PostgreSQL</span>
+              </div>
+              <h3 class="project-card__title">NovaPulse Analytics</h3>
+              <p class="project-card__desc">Real-time analytics dashboard with live WebSocket streaming, interactive D3 charts, and customisable widget layouts.</p>
+              <div class="project-card__actions">
+                <button class="btn btn-primary btn-sm" data-modal-trigger aria-label="View NovaPulse Analytics details">View Details</button>
+                <a href="https://github.com/chintasusmithareddy" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer" aria-label="NovaPulse GitHub (opens in new tab)">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                  Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 — EchoChat -->
+          <article class="project-card reveal reveal-delay-2" role="listitem" data-category="web"
+            data-modal-data='{"title":"EchoChat AI Messenger","desc":"A real-time AI-powered chat application built with Node.js, Socket.io, and the OpenAI API. Features smart reply suggestions, sentiment analysis, end-to-end encryption, and multilingual support for 12 languages.","tags":["Node.js","Socket.io","OpenAI","MongoDB","Redis"],"live":"https://echochat.app","github":"https://github.com/chintasusmithareddy/echochat"}'>
+            <div class="project-card__image img-zoom">
+              <img src="assets/images/project3.jpg" alt="EchoChat AI Messenger — modern chat interface with AI suggestions" width="400" height="225" loading="lazy" />
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="skill-badge">Node.js</span>
+                <span class="skill-badge badge-cyan">Socket.io</span>
+                <span class="skill-badge badge-red">OpenAI</span>
+              </div>
+              <h3 class="project-card__title">EchoChat AI Messenger</h3>
+              <p class="project-card__desc">AI-powered real-time chat with smart replies, sentiment analysis, E2E encryption, and 12-language support.</p>
+              <div class="project-card__actions">
+                <button class="btn btn-primary btn-sm" data-modal-trigger aria-label="View EchoChat details">View Details</button>
+                <a href="https://github.com/chintasusmithareddy" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer" aria-label="EchoChat GitHub (opens in new tab)">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                  Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 — GraphAPI -->
+          <article class="project-card reveal" role="listitem" data-category="api"
+            data-modal-data='{"title":"GraphAPI Toolkit","desc":"An open-source Node.js toolkit for rapidly scaffolding production-ready GraphQL APIs. Features automatic schema generation from TypeScript types, built-in authentication, rate limiting, and OpenAPI documentation export.","tags":["Node.js","GraphQL","TypeScript","PostgreSQL","JWT"],"live":"https://npmjs.com","github":"https://github.com/chintasusmithareddy/graphapi"}'>
+            <div class="project-card__image img-zoom" style="background: linear-gradient(135deg, rgba(124,58,237,0.2), rgba(6,182,212,0.2)); display:flex; align-items:center; justify-content:center; aspect-ratio:16/9;">
+              <div style="font-size:4rem;" aria-hidden="true">🔺</div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="skill-badge">GraphQL</span>
+                <span class="skill-badge badge-cyan">Node.js</span>
+                <span class="skill-badge badge-green">TypeScript</span>
+              </div>
+              <h3 class="project-card__title">GraphAPI Toolkit</h3>
+              <p class="project-card__desc">Open-source toolkit for scaffolding production GraphQL APIs with auto schema generation, auth, and OpenAPI export.</p>
+              <div class="project-card__actions">
+                <button class="btn btn-primary btn-sm" data-modal-trigger aria-label="View GraphAPI Toolkit details">View Details</button>
+                <a href="https://github.com/chintasusmithareddy" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer" aria-label="GraphAPI GitHub (opens in new tab)">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                  Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5 — DevLog OSS -->
+          <article class="project-card reveal reveal-delay-1" role="listitem" data-category="oss"
+            data-modal-data='{"title":"DevLog OSS Blog Platform","desc":"An open-source developer blogging platform with MDX support, syntax highlighting, and an editor built with ProseMirror. Features SEO-optimised static generation, newsletter integration, and comment moderation. 2.5k+ GitHub stars.","tags":["Next.js","MDX","ProseMirror","Vercel","Prisma"],"live":"https://devlog.oss.dev","github":"https://github.com/chintasusmithareddy/devlog"}'>
+            <div class="project-card__image img-zoom" style="background: linear-gradient(135deg, rgba(16,185,129,0.2), rgba(124,58,237,0.2)); display:flex; align-items:center; justify-content:center; aspect-ratio:16/9;">
+              <div style="font-size:4rem;" aria-hidden="true">📝</div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="skill-badge badge-green">Next.js</span>
+                <span class="skill-badge">MDX</span>
+                <span class="skill-badge badge-amber">⭐ 2.5k</span>
+              </div>
+              <h3 class="project-card__title">DevLog OSS Blog</h3>
+              <p class="project-card__desc">Open-source developer blogging platform with MDX, ProseMirror editor, and static generation. 2.5k stars on GitHub.</p>
+              <div class="project-card__actions">
+                <button class="btn btn-primary btn-sm" data-modal-trigger aria-label="View DevLog OSS details">View Details</button>
+                <a href="https://github.com/chintasusmithareddy" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer" aria-label="DevLog GitHub (opens in new tab)">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                  Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6 — CloudShop -->
+          <article class="project-card reveal reveal-delay-2" role="listitem" data-category="web"
+            data-modal-data='{"title":"CloudShop E-commerce","desc":"A full-stack e-commerce platform built with Next.js, Stripe, and Prisma. Features real-time inventory, AI product recommendations, multi-currency support, and a headless CMS. Processes $500k+ in monthly transactions.","tags":["Next.js","Stripe","Prisma","PostgreSQL","AI"],"live":"https://cloudshop.demo","github":"https://github.com/chintasusmithareddy/cloudshop"}'>
+            <div class="project-card__image img-zoom" style="background: linear-gradient(135deg, rgba(245,158,11,0.2), rgba(6,182,212,0.2)); display:flex; align-items:center; justify-content:center; aspect-ratio:16/9;">
+              <div style="font-size:4rem;" aria-hidden="true">🛒</div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="skill-badge badge-amber">Next.js</span>
+                <span class="skill-badge badge-cyan">Stripe</span>
+                <span class="skill-badge badge-green">Prisma</span>
+              </div>
+              <h3 class="project-card__title">CloudShop E-commerce</h3>
+              <p class="project-card__desc">Full-stack e-commerce platform with Stripe, AI recommendations, and multi-currency support. $500k+ monthly transactions.</p>
+              <div class="project-card__actions">
+                <button class="btn btn-primary btn-sm" data-modal-trigger aria-label="View CloudShop details">View Details</button>
+                <a href="https://github.com/chintasusmithareddy" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer" aria-label="CloudShop GitHub (opens in new tab)">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                  Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 7 — Zenith Task Manager -->
+          <article class="project-card reveal reveal-delay-1" role="listitem" data-category="web"
+            data-modal-data='{"title":"Zenith Task Manager","desc":"A collaborative Kanban board built with React, Tailwind CSS, and Supabase. Features live drag-and-drop task updates, user workspace sharing, role-based access control, and historical activity logs.","tags":["React","Tailwind CSS","Supabase","Dnd-kit","Webhooks"],"live":"https://zenithtask.demo","github":"https://github.com/chintasusmithareddy/zenith-task"}'>
+            <div class="project-card__image img-zoom" style="background: linear-gradient(135deg, rgba(6,182,212,0.2), rgba(16,185,129,0.2)); display:flex; align-items:center; justify-content:center; aspect-ratio:16/9;">
+              <div style="font-size:4rem;" aria-hidden="true">📋</div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="skill-badge">React</span>
+                <span class="skill-badge badge-cyan">Tailwind</span>
+                <span class="skill-badge badge-green">Supabase</span>
+              </div>
+              <h3 class="project-card__title">Zenith Task Manager</h3>
+              <p class="project-card__desc">Collaborative Kanban board featuring drag-and-drop workspaces, live database sync, and detailed activity logs.</p>
+              <div class="project-card__actions">
+                <button class="btn btn-primary btn-sm" data-modal-trigger aria-label="View Zenith Task Manager details">View Details</button>
+                <a href="https://github.com/chintasusmithareddy" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer" aria-label="Zenith Task GitHub (opens in new tab)">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                  Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 8 — Apex Video Stream -->
+          <article class="project-card reveal reveal-delay-2" role="listitem" data-category="api"
+            data-modal-data='{"title":"Apex Video Stream","desc":"A peer-to-peer real-time video streaming and communication platform using WebRTC and Node.js. Features multiple chat rooms, audio/video toggle, screen sharing, and adaptive quality based on client network speeds.","tags":["WebRTC","Node.js","Socket.io","JavaScript","Express"],"live":"https://apexstream.io","github":"https://github.com/chintasusmithareddy/apex-stream"}'>
+            <div class="project-card__image img-zoom" style="background: linear-gradient(135deg, rgba(239,68,68,0.2), rgba(124,58,237,0.2)); display:flex; align-items:center; justify-content:center; aspect-ratio:16/9;">
+              <div style="font-size:4rem;" aria-hidden="true">🎥</div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="skill-badge badge-red">WebRTC</span>
+                <span class="skill-badge">Node.js</span>
+                <span class="skill-badge badge-cyan">Socket.io</span>
+              </div>
+              <h3 class="project-card__title">Apex Video Stream</h3>
+              <p class="project-card__desc">P2P video calling and streaming dashboard utilizing WebRTC for ultra-low latency real-time communication.</p>
+              <div class="project-card__actions">
+                <button class="btn btn-primary btn-sm" data-modal-trigger aria-label="View Apex Video Stream details">View Details</button>
+                <a href="https://github.com/chintasusmithareddy" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer" aria-label="Apex Video GitHub (opens in new tab)">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                  Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 9 — Sentinel Security Vault -->
+          <article class="project-card reveal reveal-delay-3" role="listitem" data-category="oss"
+            data-modal-data='{"title":"Sentinel Security Vault","desc":"An open-source client-side password manager. Uses the Web Crypto API to secure database files with PBKDF2/AES-GCM client-side encryption. Features browser extension sync, local storage backup, and password strength auditing.","tags":["Vue.js","Web Crypto","LocalForage","WebExtension","PBKDF2"],"live":"https://sentinelvault.dev","github":"https://github.com/chintasusmithareddy/sentinel-vault"}'>
+            <div class="project-card__image img-zoom" style="background: linear-gradient(135deg, rgba(16,185,129,0.2), rgba(245,158,11,0.2)); display:flex; align-items:center; justify-content:center; aspect-ratio:16/9;">
+              <div style="font-size:4rem;" aria-hidden="true">🔑</div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="skill-badge badge-green">Vue.js</span>
+                <span class="skill-badge">Web Crypto</span>
+                <span class="skill-badge badge-amber">OSS</span>
+              </div>
+              <h3 class="project-card__title">Sentinel Security Vault</h3>
+              <p class="project-card__desc">Sleek client-side password vault with military-grade PBKDF2 / AES-GCM local browser encryption.</p>
+              <div class="project-card__actions">
+                <button class="btn btn-primary btn-sm" data-modal-trigger aria-label="View Sentinel Security Vault details">View Details</button>
+                <a href="https://github.com/chintasusmithareddy" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer" aria-label="Sentinel Vault GitHub (opens in new tab)">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                  Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 10 — Lumina Weather Engine -->
+          <article class="project-card reveal reveal-delay-1" role="listitem" data-category="design"
+            data-modal-data='{"title":"Lumina Weather Engine","desc":"An interactive weather analytics portal utilizing OpenWeather APIs and Leaflet.js maps. Features dynamic geographic forecast visualization overlay, user settings personalization, custom weather icons animation, and automatic location detection.","tags":["JavaScript","Leaflet.js","OpenWeather API","Sass","Motion Design"],"live":"https://luminaweather.app","github":"https://github.com/chintasusmithareddy/lumina-weather"}'>
+            <div class="project-card__image img-zoom" style="background: linear-gradient(135deg, rgba(6,182,212,0.2), rgba(245,158,11,0.2)); display:flex; align-items:center; justify-content:center; aspect-ratio:16/9;">
+              <div style="font-size:4rem;" aria-hidden="true">🌦️</div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="skill-badge badge-cyan">Leaflet.js</span>
+                <span class="skill-badge">OpenWeather</span>
+                <span class="skill-badge badge-amber">Motion</span>
+              </div>
+              <h3 class="project-card__title">Lumina Weather Engine</h3>
+              <p class="project-card__desc">Interactive dashboard with Leaflet map overlays, animated weather indicators, and live local forecasts.</p>
+              <div class="project-card__actions">
+                <button class="btn btn-primary btn-sm" data-modal-trigger aria-label="View Lumina Weather Engine details">View Details</button>
+                <a href="https://github.com/chintasusmithareddy" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer" aria-label="Lumina Weather GitHub (opens in new tab)">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                  Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div><!-- /.projects-grid -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── Project Modal ── -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 class="modal-title" id="modal-title">Project Title</h2>
+        <button class="modal-close" id="modal-close" aria-label="Close project details">✕</button>
+      </div>
+      <div class="modal-tags" id="modal-tags" aria-label="Technologies used"></div>
+      <p id="modal-desc" style="color:var(--text-secondary);line-height:1.7;"></p>
+      <div class="modal-actions">
+        <a href="#" class="btn btn-primary" id="modal-live" target="_blank" rel="noopener noreferrer" aria-label="View live demo (opens in new tab)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+          Live Demo
+        </a>
+        <a href="#" class="btn btn-secondary" id="modal-github" target="_blank" rel="noopener noreferrer" aria-label="View source code on GitHub (opens in new tab)">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          Source Code
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-bottom">
+          <p>&copy; 2026 Chinta Susmitha reddy. All rights reserved.</p>
+          <nav aria-label="Footer navigation">
+            <a href="index.html" class="nav-link" style="font-size:var(--text-sm);">Home</a> ·
+            <a href="skills.html" class="nav-link" style="font-size:var(--text-sm);">Skills</a> ·
+            <a href="contact.html" class="nav-link" style="font-size:var(--text-sm);">Contact</a>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"/></svg>
+  </button>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume — Chinta Susmitha reddy | Full-Stack Developer CV</title>
+  <meta name="description" content="View Chinta Susmitha reddy's professional resume — 5+ years as a full-stack developer at Vercel, Stripe, Figma, and Google. Download PDF version available." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://chintasusmithareddy.dev/resume.html" />
+  <meta property="og:title"       content="Resume — Chinta Susmitha reddy" />
+  <meta property="og:description" content="Professional resume of Chinta Susmitha reddy — Senior Frontend Engineer with 5+ years experience." />
+  <meta property="og:url"         content="https://chintasusmithareddy.dev/resume.html" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>" />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <style>
+    /* Resume-specific styles */
+    .resume-section-title {
+      display: flex;
+      align-items: center;
+      gap: var(--space-3);
+      font-size: var(--text-xl);
+      font-weight: 700;
+      padding-bottom: var(--space-4);
+      margin-bottom: var(--space-6);
+      border-bottom: 2px solid var(--border-color);
+    }
+    .resume-section-title::before {
+      content: '';
+      display: block;
+      width: 4px;
+      height: 1.2em;
+      background: var(--accent-gradient);
+      border-radius: var(--radius-full);
+      flex-shrink: 0;
+    }
+    .resume-exp-item {
+      padding: var(--space-5);
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      margin-bottom: var(--space-4);
+      transition: border-color var(--transition-base);
+    }
+    .resume-exp-item:hover { border-color: var(--border-accent); }
+    .resume-exp-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: var(--space-4);
+      flex-wrap: wrap;
+      margin-bottom: var(--space-2);
+    }
+    .resume-exp-role { font-size: var(--text-lg); font-weight: 700; }
+    .resume-exp-date {
+      font-size: var(--text-xs);
+      font-family: var(--font-mono);
+      color: var(--text-accent);
+      background: rgba(124,58,237,0.1);
+      border: 1px solid var(--border-accent);
+      padding: var(--space-1) var(--space-3);
+      border-radius: var(--radius-full);
+      white-space: nowrap;
+    }
+    .resume-exp-company { font-size: var(--text-sm); color: var(--text-muted); margin-bottom: var(--space-3); }
+    .resume-exp-bullets {
+      padding-left: var(--space-5);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+    }
+    .resume-exp-bullets li {
+      font-size: var(--text-sm);
+      color: var(--text-secondary);
+      line-height: 1.6;
+      list-style: disc;
+    }
+    .resume-exp-bullets li::marker { color: var(--accent-primary); }
+    .resume-tags { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-4); }
+
+    @media print {
+      .main-nav, .site-footer, .back-to-top, .skip-nav, .page-hero, .print-hide { display: none !important; }
+      .main-content { padding-top: 0 !important; }
+      body { background: #fff !important; color: #000 !important; }
+      .card, .resume-exp-item { border: 1px solid #ddd !important; background: #fff !important; }
+    }
+  </style>
+</head>
+<body class="site-wrapper">
+
+  <a class="skip-nav" href="#main-content">Skip to main content</a>
+
+  <nav class="main-nav" id="main-nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="Chinta Susmitha reddy — Home">AM</a>
+      <ul class="nav-links" role="list" aria-label="Site pages">
+        <li><a href="index.html"    class="nav-link">Home</a></li>
+        <li><a href="about.html"    class="nav-link">About</a></li>
+        <li><a href="skills.html"   class="nav-link">Skills</a></li>
+        <li><a href="projects.html" class="nav-link">Projects</a></li>
+        <li><a href="resume.html"   class="nav-link" aria-current="page">Resume</a></li>
+        <li><a href="contact.html"  class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Switch to light mode" aria-pressed="false">
+          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+          <svg class="theme-icon-sun"  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="display:none"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </button>
+        <a href="contact.html" class="btn btn-primary btn-sm">Hire Me</a>
+        <button class="nav-burger" id="nav-burger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="burger-line" aria-hidden="true"></span>
+          <span class="burger-line" aria-hidden="true"></span>
+          <span class="burger-line" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <div class="nav-overlay" id="nav-overlay" aria-hidden="true"></div>
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Navigation menu" aria-modal="true">
+    <a href="index.html"    class="nav-link">🏠 Home</a>
+    <a href="about.html"    class="nav-link">👤 About</a>
+    <a href="skills.html"   class="nav-link">⚡ Skills</a>
+    <a href="projects.html" class="nav-link">🚀 Projects</a>
+    <a href="resume.html"   class="nav-link" aria-current="page">📄 Resume</a>
+    <a href="contact.html"  class="nav-link">✉️ Contact</a>
+    <div style="margin-top:auto;padding-top:1rem;border-top:1px solid var(--border-color);">
+      <a href="contact.html" class="btn btn-primary" style="width:100%;justify-content:center;">Hire Me</a>
+    </div>
+  </div>
+
+  <main class="main-content" id="main-content">
+
+    <!-- Page Hero -->
+    <section class="page-hero print-hide" aria-label="Resume page header">
+      <div class="orb orb-1" style="top:0;left:20%;opacity:0.4;" aria-hidden="true"></div>
+      <div class="container" style="position:relative;z-index:1;">
+        <span class="section-tag reveal">Career Overview</span>
+        <h1 class="page-hero__title reveal reveal-delay-1">My <span class="text-gradient">Resume</span></h1>
+        <p class="page-hero__desc reveal reveal-delay-2">5+ years building impactful products at industry-leading companies.</p>
+        <div style="display:flex;gap:var(--space-4);justify-content:center;flex-wrap:wrap;margin-top:var(--space-6);" class="reveal reveal-delay-3 print-hide">
+          <a href="assets/resume-chinta-ssusmithareddy.pdf" class="btn btn-primary btn-lg" download aria-label="Download Chinta Susmitha reddy's resume as PDF">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+            Download PDF
+          </a>
+          <button class="btn btn-secondary btn-lg" onclick="window.print()" aria-label="Print this resume">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/></svg>
+            Print Resume
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resume Content -->
+    <section class="section" aria-label="Full resume content">
+      <div class="container-sm">
+
+        <!-- Resume Header (print header) -->
+        <div style="text-align:center;padding:var(--space-8);background:var(--bg-card);border:1px solid var(--border-color);border-radius:var(--radius-xl);margin-bottom:var(--space-8);" class="reveal" aria-label="Contact information">
+          <h2 style="font-size:var(--text-4xl);font-weight:900;letter-spacing:-0.02em;margin-bottom:var(--space-2);">Chinta <span class="text-gradient">Morgan</span></h2>
+          <p style="font-size:var(--text-lg);color:var(--text-muted);margin-bottom:var(--space-5);">Senior Full-Stack Developer</p>
+          <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:var(--space-4);font-size:var(--text-sm);color:var(--text-muted);">
+            <span>📧 <a href="mailto:chinta@chintasusmithareddy.dev" style="color:var(--text-accent);">chinta@chintasusmithareddy.dev</a></span>
+            <span>🌐 <a href="https://chintasusmithareddy.dev" style="color:var(--text-accent);" target="_blank" rel="noopener noreferrer">chintasusmithareddy.dev</a></span>
+            <span>💼 <a href="https://linkedin.com/in/chintasusmithareddy" style="color:var(--text-accent);" target="_blank" rel="noopener noreferrer">linkedin/chintasusmithareddy</a></span>
+            <span>🐙 <a href="https://github.com/chintasusmithareddy" style="color:var(--text-accent);" target="_blank" rel="noopener noreferrer">github/chintasusmithareddy</a></span>
+            <span>📍 San Francisco, CA</span>
+          </div>
+        </div>
+
+        <!-- Summary -->
+        <div class="reveal" style="margin-bottom:var(--space-10);">
+          <h3 class="resume-section-title">Professional Summary</h3>
+          <p style="line-height:1.8;">
+            Passionate full-stack developer with <strong>5+ years of experience</strong> building scalable web applications and design systems. 
+            Proven expertise in React, Next.js, Node.js, and cloud infrastructure. 
+            Strong advocate for <strong>web accessibility</strong> and <strong>performance optimisation</strong>. 
+            Former engineer at Vercel, Stripe, and Figma — experienced in shipping features to millions of users.
+          </p>
+        </div>
+
+        <!-- Experience -->
+        <div class="reveal" style="margin-bottom:var(--space-10);">
+          <h3 class="resume-section-title">Work Experience</h3>
+
+          <article class="resume-exp-item">
+            <div class="resume-exp-header">
+              <div>
+                <div class="resume-exp-role">Senior Frontend Engineer</div>
+                <div class="resume-exp-company">Vercel · San Francisco, CA · Full-time</div>
+              </div>
+              <time class="resume-exp-date" datetime="2022">Jan 2022 — Present</time>
+            </div>
+            <ul class="resume-exp-bullets" aria-label="Responsibilities and achievements at Vercel">
+              <li>Led development of the Next.js dashboard, reducing page load time by <strong>40%</strong> through SSR optimisation and code splitting</li>
+              <li>Mentored 4 junior developers, ran weekly code reviews, and established frontend architecture standards adopted org-wide</li>
+              <li>Shipped 15+ production features serving <strong>1M+ users</strong>, including the Edge Runtime configuration UI</li>
+              <li>Drove accessibility initiative resulting in <strong>WCAG AA compliance</strong> across all product surfaces</li>
+            </ul>
+            <div class="resume-tags"><span class="skill-badge">Next.js</span><span class="skill-badge badge-cyan">TypeScript</span><span class="skill-badge badge-green">Tailwind CSS</span><span class="skill-badge badge-amber">Edge Runtime</span></div>
+          </article>
+
+          <article class="resume-exp-item">
+            <div class="resume-exp-header">
+              <div>
+                <div class="resume-exp-role">Full-Stack Developer</div>
+                <div class="resume-exp-company">Stripe · Remote · Full-time</div>
+              </div>
+              <time class="resume-exp-date" datetime="2020">Mar 2020 — Dec 2021</time>
+            </div>
+            <ul class="resume-exp-bullets" aria-label="Responsibilities and achievements at Stripe">
+              <li>Built and maintained payment infrastructure APIs handling <strong>$2B+ in annual transactions</strong></li>
+              <li>Developed internal developer tools reducing onboarding time for new engineers by 35%</li>
+              <li>Contributed to open-source Stripe SDKs with <strong>10k+ GitHub stars</strong> across 5 repositories</li>
+              <li>Designed and implemented rate-limiting and fraud detection middleware with 99.99% uptime</li>
+            </ul>
+            <div class="resume-tags"><span class="skill-badge">Node.js</span><span class="skill-badge badge-cyan">GraphQL</span><span class="skill-badge badge-green">PostgreSQL</span><span class="skill-badge badge-red">Redis</span></div>
+          </article>
+
+          <article class="resume-exp-item">
+            <div class="resume-exp-header">
+              <div>
+                <div class="resume-exp-role">Junior Web Developer</div>
+                <div class="resume-exp-company">Figma · San Francisco, CA · Full-time</div>
+              </div>
+              <time class="resume-exp-date" datetime="2019">Jun 2019 — Feb 2020</time>
+            </div>
+            <ul class="resume-exp-bullets" aria-label="Responsibilities and achievements at Figma">
+              <li>Contributed to Figma's plugin ecosystem, implementing <strong>15+ community-requested features</strong></li>
+              <li>Built interactive prototyping tools using WebAssembly for near-native performance</li>
+              <li>Collaborated with designers to deliver pixel-perfect UI components with sub-16ms render times</li>
+            </ul>
+            <div class="resume-tags"><span class="skill-badge">React</span><span class="skill-badge badge-cyan">WebAssembly</span><span class="skill-badge badge-amber">WebGL</span></div>
+          </article>
+
+          <article class="resume-exp-item">
+            <div class="resume-exp-header">
+              <div>
+                <div class="resume-exp-role">Software Engineering Intern</div>
+                <div class="resume-exp-company">Google · Mountain View, CA · Internship</div>
+              </div>
+              <time class="resume-exp-date" datetime="2018">May 2018 — Aug 2018</time>
+            </div>
+            <ul class="resume-exp-bullets" aria-label="Responsibilities and achievements at Google">
+              <li>Developed internal tooling for Chrome DevTools team, improving developer productivity by 20%</li>
+              <li>Contributed <strong>3 accepted patches</strong> to the open-source Chromium codebase</li>
+            </ul>
+            <div class="resume-tags"><span class="skill-badge">C++</span><span class="skill-badge badge-cyan">JavaScript</span><span class="skill-badge badge-green">Chromium</span></div>
+          </article>
+        </div>
+
+        <!-- Education -->
+        <div class="reveal" style="margin-bottom:var(--space-10);">
+          <h3 class="resume-section-title">Education</h3>
+          <div class="resume-exp-item">
+            <div class="resume-exp-header">
+              <div>
+                <div class="resume-exp-role">B.S. Computer Science</div>
+                <div class="resume-exp-company">University of California, Berkeley — GPA: 3.8 / 4.0</div>
+              </div>
+              <time class="resume-exp-date" datetime="2015">2015 — 2019</time>
+            </div>
+            <ul class="resume-exp-bullets">
+              <li>Specialisation: Human-Computer Interaction &amp; Distributed Systems</li>
+              <li>Dean's List all 4 years · President of ACM Student Chapter</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Certifications -->
+        <div class="reveal" style="margin-bottom:var(--space-10);">
+          <h3 class="resume-section-title">Certifications</h3>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:var(--space-4);">
+            <div class="card" style="text-align:center;" aria-label="AWS certification">
+              <div style="font-size:1.5rem;margin-bottom:var(--space-2);" aria-hidden="true">☁️</div>
+              <strong style="font-size:var(--text-sm);">AWS Solutions Architect — Professional</strong>
+              <p style="font-size:var(--text-xs);color:var(--text-muted);margin-top:var(--space-1);">Amazon Web Services · 2023</p>
+            </div>
+            <div class="card" style="text-align:center;" aria-label="Google UX certification">
+              <div style="font-size:1.5rem;margin-bottom:var(--space-2);" aria-hidden="true">🎨</div>
+              <strong style="font-size:var(--text-sm);">Google UX Design Professional</strong>
+              <p style="font-size:var(--text-xs);color:var(--text-muted);margin-top:var(--space-1);">Google Career Certificates · 2022</p>
+            </div>
+            <div class="card" style="text-align:center;" aria-label="Meta certification">
+              <div style="font-size:1.5rem;margin-bottom:var(--space-2);" aria-hidden="true">⚛️</div>
+              <strong style="font-size:var(--text-sm);">Meta React Developer Certificate</strong>
+              <p style="font-size:var(--text-xs);color:var(--text-muted);margin-top:var(--space-1);">Meta · 2021</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Core Skills -->
+        <div class="reveal">
+          <h3 class="resume-section-title">Core Skills</h3>
+          <div style="display:grid;gap:var(--space-4);">
+            <div>
+              <strong style="font-size:var(--text-sm);color:var(--text-muted);display:block;margin-bottom:var(--space-2);">Frontend</strong>
+              <div style="display:flex;flex-wrap:wrap;gap:var(--space-2);">
+                <span class="skill-badge">JavaScript</span><span class="skill-badge">TypeScript</span><span class="skill-badge">React</span><span class="skill-badge">Next.js</span><span class="skill-badge">CSS3</span><span class="skill-badge">HTML5</span>
+              </div>
+            </div>
+            <div>
+              <strong style="font-size:var(--text-sm);color:var(--text-muted);display:block;margin-bottom:var(--space-2);">Backend</strong>
+              <div style="display:flex;flex-wrap:wrap;gap:var(--space-2);">
+                <span class="skill-badge badge-cyan">Node.js</span><span class="skill-badge badge-cyan">Python</span><span class="skill-badge badge-cyan">GraphQL</span><span class="skill-badge badge-cyan">REST APIs</span><span class="skill-badge badge-cyan">PostgreSQL</span>
+              </div>
+            </div>
+            <div>
+              <strong style="font-size:var(--text-sm);color:var(--text-muted);display:block;margin-bottom:var(--space-2);">DevOps &amp; Tools</strong>
+              <div style="display:flex;flex-wrap:wrap;gap:var(--space-2);">
+                <span class="skill-badge badge-green">AWS</span><span class="skill-badge badge-green">Docker</span><span class="skill-badge badge-green">Git</span><span class="skill-badge badge-green">CI/CD</span><span class="skill-badge badge-green">Figma</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer print-hide" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-bottom">
+          <p>&copy; 2026 Chinta Susmitha reddy. All rights reserved.</p>
+          <nav aria-label="Footer navigation">
+            <a href="index.html" class="nav-link" style="font-size:var(--text-sm);">Home</a> ·
+            <a href="projects.html" class="nav-link" style="font-size:var(--text-sm);">Projects</a> ·
+            <a href="contact.html" class="nav-link" style="font-size:var(--text-sm);">Contact</a>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top print-hide" id="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"/></svg>
+  </button>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+</body>
+</html>

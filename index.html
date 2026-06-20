@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- ── SEO Meta Tags ── -->
+  <title>Chinta Susmitha reddy — Full-Stack Developer & UI/UX Enthusiast</title>
+  <meta name="description" content="Chinta Susmitha reddy is a passionate full-stack developer specializing in modern web technologies, creating beautiful, performant, and accessible digital experiences." />
+  <meta name="keywords" content="full-stack developer, web developer, React, Node.js, portfolio, Chinta Susmitha reddy" />
+  <meta name="author" content="Chinta Susmitha reddy" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://chintasusmithareddy.dev/index.html" />
+
+  <!-- ── Open Graph ── -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:url"         content="https://chintasusmithareddy.dev/" />
+  <meta property="og:title"       content="Chinta Susmitha reddy — Full-Stack Developer" />
+  <meta property="og:description" content="Crafting beautiful, accessible, and performant web experiences with modern technologies." />
+  <meta property="og:image"       content="assets/images/og-cover.png" />
+
+  <!-- ── Twitter Card ── -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:title"       content="Chinta Susmitha reddy — Full-Stack Developer" />
+  <meta name="twitter:description" content="Crafting beautiful, accessible, and performant web experiences." />
+  <meta name="twitter:image"       content="assets/images/og-cover.png" />
+
+  <!-- ── Structured Data ── -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Chinta Susmitha reddy",
+    "url": "https://chintasusmithareddy.dev",
+    "jobTitle": "Full-Stack Developer",
+    "description": "Passionate full-stack developer creating beautiful and accessible web experiences.",
+    "sameAs": [
+      "https://github.com/chintasusmithareddy",
+      "https://linkedin.com/in/chintasusmithareddy",
+      "https://twitter.com/chintasusmithareddy"
+    ]
+  }
+  </script>
+
+  <!-- ── Stylesheets ── -->
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+
+  <!-- ── Favicon ── -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>" />
+</head>
+<body class="site-wrapper">
+
+  <!-- ── Skip Navigation ── -->
+  <a class="skip-nav" href="#main-content">Skip to main content</a>
+
+  <!-- ── Navigation ── -->
+  <nav class="main-nav" id="main-nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="Chinta Susmitha reddy — Home">AM</a>
+
+      <ul class="nav-links" role="list" aria-label="Site pages">
+        <li><a href="index.html"    class="nav-link" aria-current="page">Home</a></li>
+        <li><a href="about.html"    class="nav-link">About</a></li>
+        <li><a href="skills.html"   class="nav-link">Skills</a></li>
+        <li><a href="projects.html" class="nav-link">Projects</a></li>
+        <li><a href="resume.html"   class="nav-link">Resume</a></li>
+        <li><a href="contact.html"  class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Switch to light mode" aria-pressed="false">
+          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/>
+          </svg>
+          <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="display:none">
+            <circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+        </button>
+        <a href="contact.html" class="btn btn-primary btn-sm" aria-label="Hire Chinta Susmitha reddy">Hire Me</a>
+
+        <button class="nav-burger" id="nav-burger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="burger-line" aria-hidden="true"></span>
+          <span class="burger-line" aria-hidden="true"></span>
+          <span class="burger-line" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── Mobile Menu Overlay ── -->
+  <div class="nav-overlay" id="nav-overlay" aria-hidden="true"></div>
+
+  <!-- ── Mobile Menu ── -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Navigation menu" aria-modal="true">
+    <a href="index.html"    class="nav-link" aria-current="page">🏠 Home</a>
+    <a href="about.html"    class="nav-link">👤 About</a>
+    <a href="skills.html"   class="nav-link">⚡ Skills</a>
+    <a href="projects.html" class="nav-link">🚀 Projects</a>
+    <a href="resume.html"   class="nav-link">📄 Resume</a>
+    <a href="contact.html"  class="nav-link">✉️ Contact</a>
+    <div style="margin-top:auto; padding-top: 1rem; border-top: 1px solid var(--border-color);">
+      <a href="contact.html" class="btn btn-primary" style="width:100%; justify-content:center;">Hire Me</a>
+    </div>
+  </div>
+
+  <!-- ── Main Content ── -->
+  <main class="main-content" id="main-content">
+
+    <!-- ══════════════════ HERO SECTION ══════════════════ -->
+    <section class="hero" aria-label="Hero introduction" id="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__mesh"></div>
+        <div class="hero__grid-pattern"></div>
+        <!-- Floating orbs -->
+        <div class="orb orb-1" style="top:10%;left:5%;"></div>
+        <div class="orb orb-2" style="bottom:15%;right:5%;"></div>
+        <div class="orb orb-3" style="top:60%;left:60%;"></div>
+      </div>
+
+      <div class="hero__inner">
+        <div class="hero__content">
+          <!-- Text -->
+          <div class="hero__text">
+            <span class="hero__greeting hero-title-enter">Hello, World!</span>
+
+            <h1 class="hero__name hero-title-enter">
+              I'm <span class="text-gradient">Chinta Susmitha reddy</span>
+            </h1>
+
+            <p class="hero__role-line hero-subtitle-enter" aria-live="polite">
+              <span id="typewriter-text" aria-label="Full-Stack Developer"></span>
+              <span class="typewriter-cursor" aria-hidden="true"></span>
+            </p>
+
+            <p class="hero__desc hero-desc-enter">
+              I craft <strong>beautiful</strong>, <strong>accessible</strong>, and <strong>blazing-fast</strong> web 
+              experiences. Turning complex problems into elegant solutions, one line of code at a time.
+            </p>
+
+            <div class="hero__cta hero-cta-enter">
+              <a href="projects.html" class="btn btn-primary btn-lg btn-ripple" aria-label="View my projects">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                View My Work
+              </a>
+              <a href="contact.html" class="btn btn-secondary btn-lg" aria-label="Contact Chinta Susmitha reddy">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                Get In Touch
+              </a>
+            </div>
+
+            <div class="hero__social hero-cta-enter" role="list" aria-label="Social media links">
+              <div role="listitem">
+                <a href="https://github.com/chintasusmithareddy" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (opens in new tab)">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                </a>
+              </div>
+              <div role="listitem">
+                <a href="https://linkedin.com/in/chintasusmithareddy" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in new tab)">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                </a>
+              </div>
+              <div role="listitem">
+                <a href="https://twitter.com/chintasusmithareddy" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Twitter profile (opens in new tab)">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.748l7.73-8.835L1.254 2.25H8.08l4.259 5.631L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z"/></svg>
+                </a>
+              </div>
+              <div role="listitem">
+                <a href="https://dribbble.com/chintasusmithareddy" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Dribbble profile (opens in new tab)">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 6.628 5.374 12 12 12 6.628 0 12-5.372 12-12 0-6.627-5.372-12-12-12zm7.92 5.672a10.078 10.078 0 012.134 6.2c-.312-.063-3.44-.7-6.589-.303-.07-.173-.138-.347-.21-.524-.204-.499-.427-1-.66-1.489 3.481-1.416 5.07-3.457 5.325-3.884zM12 2.016c2.476 0 4.742.9 6.483 2.381-.224.396-1.653 2.31-5.022 3.566-1.569-2.882-3.31-5.26-3.578-5.638A10.12 10.12 0 0112 2.016zm-4.108.927c.257.357 1.973 2.744 3.562 5.573C6.978 9.773 3.39 9.718 3.01 9.713A10.084 10.084 0 017.892 2.943zM1.99 12.022l.031-.527c.37.008 4.573.075 9.054-1.259.253.496.498.999.73 1.509l-.35.098C6.856 13.298 4.358 17.52 4.158 17.879A10.062 10.062 0 011.99 12.022zm10.01 10.01c-2.284 0-4.381-.777-6.042-2.068.151-.347 1.975-4.024 7.116-5.822l.062-.021a38.02 38.02 0 011.938 6.88A9.976 9.976 0 0112 22.032zm4.108-.85a40.037 40.037 0 00-1.808-6.416c2.94-.47 5.52.302 5.84.398a10.095 10.095 0 01-4.032 6.018z"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Visual -->
+          <div class="hero__visual hero-image-enter" aria-hidden="true">
+            <div class="avatar-container">
+              <div class="avatar-ring">
+                <div class="avatar-ring-inner"></div>
+              </div>
+              <div class="avatar-img">
+                <img src="assets/images/profile.jpg" alt="Chinta Susmitha reddy — Full-Stack Developer" width="380" height="380" />
+              </div>
+              <div class="avatar-badge">
+                <span class="avatar-badge-dot"></span>
+                Available for work
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Indicator -->
+      <div class="scroll-indicator-wrap" aria-hidden="true">
+        <div class="scroll-mouse scroll-indicator">
+          <div class="scroll-wheel"></div>
+        </div>
+        <span>Scroll to explore</span>
+      </div>
+    </section>
+
+    <!-- ══════════════════ STATS SECTION ══════════════════ -->
+    <section class="section-sm" aria-label="Career statistics" id="stats">
+      <div class="container">
+        <div class="stats-grid">
+          <article class="stat-card reveal" aria-label="50+ projects completed">
+            <div class="stat-number" data-counter="50" data-suffix="+" aria-label="50 plus">0+</div>
+            <div class="stat-label">Projects Completed</div>
+          </article>
+          <article class="stat-card reveal reveal-delay-1" aria-label="5 years of experience">
+            <div class="stat-number" data-counter="5" data-suffix="+" aria-label="5 plus">0+</div>
+            <div class="stat-label">Years Experience</div>
+          </article>
+          <article class="stat-card reveal reveal-delay-2" aria-label="30 happy clients">
+            <div class="stat-number" data-counter="30" data-suffix="+" aria-label="30 plus">0+</div>
+            <div class="stat-label">Happy Clients</div>
+          </article>
+          <article class="stat-card reveal reveal-delay-3" aria-label="100% satisfaction rate">
+            <div class="stat-number" data-counter="100" data-suffix="%" aria-label="100 percent">0%</div>
+            <div class="stat-label">Satisfaction Rate</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════ FEATURED PROJECTS ══════════════════ -->
+    <section class="section" aria-labelledby="featured-heading" id="featured">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-tag reveal">Featured Work</span>
+          <h2 class="section-title reveal reveal-delay-1" id="featured-heading">
+            Things I've <span class="text-gradient">Built</span>
+          </h2>
+          <p class="section-desc reveal reveal-delay-2">
+            A selection of my recent projects showcasing my skills across design, development, and problem-solving.
+          </p>
+          <div class="divider reveal reveal-delay-3" aria-hidden="true"></div>
+        </header>
+
+        <div class="cards-grid-3">
+          <!-- Project 1 -->
+          <article class="project-card reveal" aria-label="StellarUI Design System project">
+            <div class="project-card__image img-zoom">
+              <img src="assets/images/project1.jpg" alt="StellarUI Design System — component library screenshot" width="400" height="225" loading="lazy" />
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags" aria-label="Technologies used">
+                <span class="skill-badge">React</span>
+                <span class="skill-badge badge-cyan">TypeScript</span>
+                <span class="skill-badge badge-amber">Storybook</span>
+              </div>
+              <h3 class="project-card__title">StellarUI Design System</h3>
+              <p class="project-card__desc">A comprehensive component library built with React and TypeScript, featuring 60+ accessible components with Storybook documentation.</p>
+              <div class="project-card__actions">
+                <a href="projects.html" class="btn btn-primary btn-sm" aria-label="View StellarUI Design System details">View Details</a>
+                <a href="https://github.com/chintasusmithareddy" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer" aria-label="StellarUI GitHub repository (opens in new tab)">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                  Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal reveal-delay-2" aria-label="NovaPulse Analytics Dashboard project">
+            <div class="project-card__image img-zoom">
+              <img src="assets/images/project2.jpg" alt="NovaPulse Analytics Dashboard — data visualization screenshot" width="400" height="225" loading="lazy" />
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags" aria-label="Technologies used">
+                <span class="skill-badge">Next.js</span>
+                <span class="skill-badge badge-cyan">D3.js</span>
+                <span class="skill-badge badge-green">PostgreSQL</span>
+              </div>
+              <h3 class="project-card__title">NovaPulse Analytics</h3>
+              <p class="project-card__desc">A real-time analytics dashboard with interactive charts, live data streaming, and customizable widgets for business intelligence.</p>
+              <div class="project-card__actions">
+                <a href="projects.html" class="btn btn-primary btn-sm" aria-label="View NovaPulse Analytics details">View Details</a>
+                <a href="https://github.com/chintasusmithareddy" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer" aria-label="NovaPulse GitHub repository (opens in new tab)">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                  Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal reveal-delay-3" aria-label="EchoChat AI Messenger project">
+            <div class="project-card__image img-zoom">
+              <img src="assets/images/project3.jpg" alt="EchoChat AI Messenger — chat interface screenshot" width="400" height="225" loading="lazy" />
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags" aria-label="Technologies used">
+                <span class="skill-badge">Node.js</span>
+                <span class="skill-badge badge-cyan">Socket.io</span>
+                <span class="skill-badge badge-red">OpenAI</span>
+              </div>
+              <h3 class="project-card__title">EchoChat AI Messenger</h3>
+              <p class="project-card__desc">A real-time AI-powered chat application with smart reply suggestions, sentiment analysis, and multilingual support.</p>
+              <div class="project-card__actions">
+                <a href="projects.html" class="btn btn-primary btn-sm" aria-label="View EchoChat details">View Details</a>
+                <a href="https://github.com/chintasusmithareddy" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer" aria-label="EchoChat GitHub repository (opens in new tab)">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                  Code
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div style="text-align:center; margin-top:var(--space-12);">
+          <a href="projects.html" class="btn btn-secondary btn-lg reveal" aria-label="View all projects">
+            View All Projects
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════ SKILLS STRIP ══════════════════ -->
+    <section class="section-sm" aria-labelledby="skills-strip-heading" id="skills-strip" style="background: var(--bg-secondary); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+      <div class="container">
+        <h2 class="sr-only" id="skills-strip-heading">Technologies I work with</h2>
+        <div style="display:flex; flex-wrap:wrap; gap:var(--space-3); justify-content:center;" role="list" aria-label="Technology skills">
+          <span class="skill-badge reveal" role="listitem">JavaScript</span>
+          <span class="skill-badge badge-cyan reveal reveal-delay-1" role="listitem">TypeScript</span>
+          <span class="skill-badge reveal reveal-delay-2" role="listitem">React</span>
+          <span class="skill-badge badge-amber reveal reveal-delay-3" role="listitem">Next.js</span>
+          <span class="skill-badge badge-green reveal" role="listitem">Node.js</span>
+          <span class="skill-badge reveal reveal-delay-1" role="listitem">Python</span>
+          <span class="skill-badge badge-cyan reveal reveal-delay-2" role="listitem">PostgreSQL</span>
+          <span class="skill-badge badge-red reveal reveal-delay-3" role="listitem">Docker</span>
+          <span class="skill-badge reveal" role="listitem">AWS</span>
+          <span class="skill-badge badge-amber reveal reveal-delay-1" role="listitem">GraphQL</span>
+          <span class="skill-badge badge-green reveal reveal-delay-2" role="listitem">Figma</span>
+          <span class="skill-badge reveal reveal-delay-3" role="listitem">Git</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════ CTA SECTION ══════════════════ -->
+    <section class="section" aria-labelledby="cta-heading" id="cta">
+      <div class="container" style="text-align:center;">
+        <div class="reveal" style="max-width:600px; margin:0 auto; padding: var(--space-12); background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-xl); backdrop-filter: blur(12px);">
+          <div style="font-size:3rem; margin-bottom:var(--space-4);" aria-hidden="true">🚀</div>
+          <h2 class="section-title" id="cta-heading" style="font-size: var(--text-3xl); margin-bottom:var(--space-4);">
+            Let's Build Something <span class="text-gradient">Amazing</span>
+          </h2>
+          <p style="color:var(--text-muted); margin-bottom:var(--space-8);">
+            Have a project in mind? I'd love to help bring your vision to life. Let's collaborate and create something extraordinary.
+          </p>
+          <div style="display:flex; gap:var(--space-4); justify-content:center; flex-wrap:wrap;">
+            <a href="contact.html" class="btn btn-primary btn-lg btn-ripple" aria-label="Start a project with Chinta Susmitha reddy">
+              Start a Project
+            </a>
+            <a href="resume.html" class="btn btn-secondary btn-lg" aria-label="View Chinta Susmitha reddy's resume">
+              View Resume
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── Footer ── -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-grid" style="margin-bottom:var(--space-8);">
+          <div class="footer-brand">
+            <a href="index.html" class="nav-logo" aria-label="Chinta Susmitha reddy — Home">AM</a>
+            <p style="margin-top:var(--space-3);">Building beautiful digital experiences with clean code and creative design.</p>
+            <div class="social-links" style="margin-top:var(--space-5);" role="list" aria-label="Social media links">
+              <div role="listitem">
+                <a href="https://github.com/chintasusmithareddy" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in new tab)">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                </a>
+              </div>
+              <div role="listitem">
+                <a href="https://linkedin.com/in/chintasusmithareddy" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in new tab)">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+          <nav aria-label="Quick links">
+            <h3 style="font-size:var(--text-sm);font-weight:700;text-transform:uppercase;letter-spacing:0.05em;color:var(--text-muted);margin-bottom:var(--space-4);">Quick Links</h3>
+            <ul style="display:flex;flex-direction:column;gap:var(--space-2);" role="list">
+              <li><a href="index.html"    class="nav-link" style="font-size:var(--text-sm);">Home</a></li>
+              <li><a href="about.html"    class="nav-link" style="font-size:var(--text-sm);">About</a></li>
+              <li><a href="projects.html" class="nav-link" style="font-size:var(--text-sm);">Projects</a></li>
+              <li><a href="contact.html"  class="nav-link" style="font-size:var(--text-sm);">Contact</a></li>
+            </ul>
+          </nav>
+          <nav aria-label="Services">
+            <h3 style="font-size:var(--text-sm);font-weight:700;text-transform:uppercase;letter-spacing:0.05em;color:var(--text-muted);margin-bottom:var(--space-4);">Services</h3>
+            <ul style="display:flex;flex-direction:column;gap:var(--space-2);" role="list">
+              <li><span style="font-size:var(--text-sm);color:var(--text-muted);">Web Development</span></li>
+              <li><span style="font-size:var(--text-sm);color:var(--text-muted);">UI/UX Design</span></li>
+              <li><span style="font-size:var(--text-sm);color:var(--text-muted);">API Development</span></li>
+              <li><span style="font-size:var(--text-sm);color:var(--text-muted);">Consulting</span></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 Chinta Susmitha reddy. All rights reserved.</p>
+          <p>Designed &amp; Built with <span aria-label="love">❤️</span> using HTML, CSS &amp; JS</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ── Back to Top ── -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"/>
+    </svg>
+  </button>
+
+  <!-- ── Scripts ── -->
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+</body>
+</html>
